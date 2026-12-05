@@ -7,7 +7,7 @@ type Props = { mode: Mode; flightReady: boolean; onMode: (m: Mode) => void }
 export default function Hud({ mode, flightReady, onMode }: Props) {
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-hair bg-void/85 backdrop-blur-[2px]">
-      <div className="mx-auto flex h-12 max-w-[1240px] items-center gap-3 px-4 font-mono text-[10px] uppercase tracking-[0.05em] whitespace-nowrap sm:gap-6 sm:px-8 sm:text-[11px] sm:tracking-[0.08em]">
+      <div className="mx-auto flex h-12 max-w-[1240px] items-center gap-2.5 px-3 font-mono text-[10px] uppercase tracking-[0.04em] whitespace-nowrap sm:gap-6 sm:px-8 sm:text-[11px] sm:tracking-[0.08em]">
         <a href="#top" className="text-star hover:text-signal">
           {person.hudName}
         </a>
@@ -15,7 +15,7 @@ export default function Hud({ mode, flightReady, onMode }: Props) {
           {person.coordinates} — {person.city.toUpperCase()}
         </span>
 
-        <div className="ml-auto flex items-center gap-3 sm:gap-6">
+        <div className="ml-auto flex items-center gap-2.5 sm:gap-6">
           <div role="group" aria-label="View mode" className="flex items-center gap-1.5 sm:gap-2">
             <button
               type="button"
@@ -49,7 +49,7 @@ export default function Hud({ mode, flightReady, onMode }: Props) {
           <a className="hover:text-signal" href={person.github} target="_blank" rel="noopener noreferrer">
             GitHub ↗
           </a>
-          <a className="hidden hover:text-signal sm:inline" href={person.resume} target="_blank" rel="noopener">
+          <a className="hover:text-signal" href={person.resume} target="_blank" rel="noopener">
             Résumé
           </a>
         </div>
