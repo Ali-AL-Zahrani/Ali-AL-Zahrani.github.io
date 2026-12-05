@@ -74,22 +74,6 @@ body { margin: 0; line-height: 1.6; }
   outline-offset: 3px;
 }
 
-/* Blinking status dot */
-.signal-dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 999px;
-  background: var(--signal);
-  display: inline-block;
-}
-@media (prefers-reduced-motion: no-preference) {
-  .signal-dot { animation: blink 2.4s steps(1, end) infinite; }
-}
-@keyframes blink {
-  0%, 70% { opacity: 1; }
-  70.01%, 100% { opacity: 0.15; }
-}
-
 /* Crosshair corner ticks on a block */
 .ticks { position: relative; }
 .ticks::before,

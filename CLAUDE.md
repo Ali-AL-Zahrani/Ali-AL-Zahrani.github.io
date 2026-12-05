@@ -102,7 +102,6 @@ Main block:
 - Role line (mono): `AI ENGINEER — LLMs · RAG · EARTH-OBSERVATION AI`
 - One short paragraph:
   > Computer Science graduate from IMSIU in Riyadh. I build AI systems that have to be right: retrieval assistants that cite their sources, satellite-change detection that an analyst can check, and health monitors that refuse bad sensor data.
-- Status line (mono, with a small blinking `--signal` dot): `OPEN TO AI / ML ENGINEERING ROLES`
 - Buttons (text with hairline underline, not filled pills): `LinkedIn ↗` · `GitHub ↗` · `Résumé` · `Email`
   - LinkedIn → https://www.linkedin.com/in/ali-ahmed-alzahrani
   - GitHub → https://github.com/Ali-AL-Zahrani
