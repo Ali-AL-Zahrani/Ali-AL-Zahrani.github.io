@@ -110,7 +110,11 @@ Main block:
 
 ### 4.2 The Station — experience and education
 
-A slowly rotating space station (simple geometry: rings and modules, thin lines). Docking at it opens a log panel with **three separate groups** (Ali asked to keep them apart; do not mix them):
+A slowly rotating space station (simple geometry: rings and modules, thin lines). Docking at it opens a log panel with **three separate groups**, in this order: Education first, then Experience, then Training programmes (Ali asked to keep them apart; do not mix them):
+
+**Education**
+
+**B.Sc. Computer Science — Imam Mohammad Ibn Saud Islamic University (IMSIU)** · Graduated
 
 **Experience**
 
@@ -130,10 +134,6 @@ A slowly rotating space station (simple geometry: rings and modules, thin lines)
 - Selected for the first AI-focused cohort. Intensive program on AI and data-driven product development, plus Swift and iOS.
 
 **Full Stack AI Engineering Bootcamp — SAAI, Riyadh**
-
-**Education**
-
-**B.Sc. Computer Science — Imam Mohammad Ibn Saud Islamic University (IMSIU)** · Graduated
 
 ### 4.3 The Star System — projects (6 planets)
 
