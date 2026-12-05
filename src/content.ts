@@ -57,35 +57,62 @@ export const person = {
   resume: '/resume.pdf',
 }
 
-export const station: Experience[] = [
+export type StationGroup = { label: string; entries: Experience[] }
+
+// Three separate groups: work experience, training programmes, education.
+export const station: StationGroup[] = [
   {
-    title: 'Agentic AI Engineer Intern',
-    org: 'APTWatch, Riyadh',
-    kind: 'Co-op training',
-    points: [
-      'Built a secure, multi-tenant, bilingual (Arabic/English) RAG assistant for two enterprise platforms: IMTITHAL (governance, risk and compliance) and EMDAD (ERP and procurement), with answers that cite their sources.',
-      'Designed an 11-stage FastAPI pipeline with two security gates (JWT, RBAC) that enforce tenant and role isolation inside Chroma vector queries: 0 isolation breaches, 14 / 14 evaluation cases passed, 179 automated tests.',
-      'Raised the retrieval relevance margin 7× with hybrid search and re-ranking; added multi-LLM fallback for resilience.',
-      'Co-authored two published technical white papers: Semantic Retrieval for Enterprise RAG Systems (15 pages) and Hardware Acceleration in Modern AI Infrastructure (11 pages; wrote the TPU and DPU sections).',
+    label: 'Experience',
+    entries: [
+      {
+        title: 'Agentic AI Engineer Intern',
+        org: 'APTWatch, Riyadh',
+        kind: 'Co-op training',
+        points: [
+          'Built a secure, multi-tenant, bilingual (Arabic/English) RAG assistant for two enterprise platforms: IMTITHAL (governance, risk and compliance) and EMDAD (ERP and procurement), with answers that cite their sources.',
+          'Designed an 11-stage FastAPI pipeline with two security gates (JWT, RBAC) that enforce tenant and role isolation inside Chroma vector queries: 0 isolation breaches, 14 / 14 evaluation cases passed, 179 automated tests.',
+          'Raised the retrieval relevance margin 7× with hybrid search and re-ranking; added multi-LLM fallback for resilience.',
+          'Co-authored two published technical white papers: Semantic Retrieval for Enterprise RAG Systems (15 pages) and Hardware Acceleration in Modern AI Infrastructure (11 pages; wrote the TPU and DPU sections).',
+        ],
+      },
+      {
+        title: 'Co-founder',
+        org: 'Yaqth',
+        kind: 'Startup',
+        points: [
+          'Co-founded a startup that built an Apple Watch safety app for people with epilepsy: it detected seizure-like movement and automatically alerted caregivers with the user’s live location.',
+          'Took the idea through a startup accelerator program, from concept to a working prototype.',
+        ],
+      },
     ],
   },
   {
-    title: 'AI Foundation Program',
-    org: 'Apple Developer Academy',
-    points: [
-      'Selected for the first AI-focused cohort. Intensive program on AI and data-driven product development, plus Swift and iOS.',
+    label: 'Training programmes',
+    entries: [
+      {
+        title: 'AI Foundation Program',
+        org: 'Apple Developer Academy',
+        points: [
+          'Selected for the first AI-focused cohort. Intensive program on AI and data-driven product development, plus Swift and iOS.',
+        ],
+      },
+      {
+        title: 'Full Stack AI Engineering Bootcamp',
+        org: 'SAAI, Riyadh',
+        points: [],
+      },
     ],
   },
   {
-    title: 'Full Stack AI Engineering Bootcamp',
-    org: 'SAAI, Riyadh',
-    points: [],
-  },
-  {
-    title: 'B.Sc. Computer Science',
-    org: 'Imam Mohammad Ibn Saud Islamic University (IMSIU)',
-    kind: 'Graduated',
-    points: [],
+    label: 'Education',
+    entries: [
+      {
+        title: 'B.Sc. Computer Science',
+        org: 'Imam Mohammad Ibn Saud Islamic University (IMSIU)',
+        kind: 'Graduated',
+        points: [],
+      },
+    ],
   },
 ]
 
