@@ -14,7 +14,7 @@ A personal portfolio where the visitor **sails through space**.
 
 - Ali's **projects are planets** in one star system. The visitor flies between them and lands on one to read about it.
 - His **club work and volunteering is a galaxy** in the distance. Clicking it flies the camera into the galaxy, where each club and each volunteer activity is its own small planet.
-- His **experience** (internship, academy, degree) is a **space station / mothership** the voyage starts from.
+- His **experience** (co-op internship and Yaqth startup), training programmes and degree is a **space station / mothership** the voyage starts from.
 
 The goal is a site that is **memorable for a human and fast for a recruiter**. A recruiter spends 6–10 seconds on a first look. They must see who Ali is, what he does and how to reach him **without flying anywhere**.
 
@@ -110,7 +110,9 @@ Main block:
 
 ### 4.2 The Station — experience and education
 
-A slowly rotating space station (simple geometry: rings and modules, thin lines). Docking at it opens a log panel:
+A slowly rotating space station (simple geometry: rings and modules, thin lines). Docking at it opens a log panel with **three separate groups** (Ali asked to keep them apart; do not mix them):
+
+**Experience**
 
 **Agentic AI Engineer Intern — APTWatch, Riyadh** · co-op training
 - Built a secure, multi-tenant, bilingual (Arabic/English) RAG assistant for two enterprise platforms: IMTITHAL (governance, risk and compliance) and EMDAD (ERP and procurement), with answers that cite their sources.
@@ -118,10 +120,18 @@ A slowly rotating space station (simple geometry: rings and modules, thin lines)
 - Raised the retrieval relevance margin `7×` with hybrid search and re-ranking; added multi-LLM fallback for resilience.
 - Co-authored two published technical white papers: *Semantic Retrieval for Enterprise RAG Systems* (15 pages) and *Hardware Acceleration in Modern AI Infrastructure* (11 pages; wrote the TPU and DPU sections).
 
+**Co-founder — Yaqth** · startup (past tense; it "detected", never "predicts")
+- Co-founded a startup that built an Apple Watch safety app for people with epilepsy: it detected seizure-like movement and automatically alerted caregivers with the user's live location.
+- Took the idea through a startup accelerator program, from concept to a working prototype.
+
+**Training programmes**
+
 **AI Foundation Program — Apple Developer Academy**
 - Selected for the first AI-focused cohort. Intensive program on AI and data-driven product development, plus Swift and iOS.
 
 **Full Stack AI Engineering Bootcamp — SAAI, Riyadh**
+
+**Education**
 
 **B.Sc. Computer Science — Imam Mohammad Ibn Saud Islamic University (IMSIU)** · Graduated
 
