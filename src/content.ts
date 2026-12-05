@@ -148,7 +148,7 @@ export const projects: Project[] = [
     name: 'TERRA-SENTINEL X',
     badge: '1ST PLACE — RIYADH',
     context:
-      'NASA Space Apps Challenge (Riyadh, Saudi Space Community) · Team ORBION (6 members) · Team lead & NISAR data engineer · Challenge: Dancing with the SARs',
+      'NASA Space Apps Challenge 2026 (Riyadh, Saudi Space Community) · Team ORBION (6 members) · Team lead & NISAR data engineer · Challenge: Dancing with the SARs',
     description:
       'A web platform that maps floods through clouds by comparing NISAR L-band radar images from before and after a flood, and shows the evidence behind every detection.',
     builtHeading: 'What I built / led',
@@ -158,7 +158,7 @@ export const projects: Project[] = [
       'The app: before/after slider, “Reveal Changes”, an Evidence Card for every flagged area, and “Smart Doubt”, which tests how stable each detection is across thresholds and marks areas that need review.',
     ],
     results: [
-      { figure: '1st place', label: 'at the NASA Space Apps Riyadh local event' },
+      { figure: '1st place', label: 'at the NASA Space Apps Challenge 2026, Riyadh local event' },
       { label: 'Advanced to NASA’s global judging' },
     ],
     stack: ['Python', 'rasterio', 'GDAL', 'NISAR L-band SAR', 'GeoTIFF / GeoJSON', 'GitHub Actions'],
