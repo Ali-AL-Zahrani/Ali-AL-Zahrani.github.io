@@ -52,10 +52,6 @@ export function Hero({ onBegin, overlay = false }: { onBegin?: () => void; overl
       </h1>
       <p className="mt-7 font-mono text-[12px] uppercase tracking-[0.08em] text-star sm:text-[13px]">{person.role}</p>
       <p className="mt-6 max-w-[38rem] text-[1.0625rem] leading-relaxed text-star/90">{person.intro}</p>
-      <p className="mt-7 flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.08em] text-star">
-        <span className="signal-dot" aria-hidden="true" />
-        {person.status}
-      </p>
       <nav aria-label="Contact" className="mt-10 flex flex-wrap gap-x-8 gap-y-3 font-mono text-[12px] uppercase tracking-[0.08em]">
         <a className="hairlink" href={person.linkedin} {...ext}>LinkedIn ↗</a>
         <a className="hairlink" href={person.github} {...ext}>GitHub ↗</a>
