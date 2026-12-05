@@ -147,12 +147,19 @@ function ProjectEntry({ p, next }: { p: Project; next?: Project }) {
           <h4 className="label">Results</h4>
           {p.results.length > 0 ? (
             <dl className="mt-4 space-y-5">
-              {p.results.map((r) => (
-                <div key={r.label} className="border-l border-hair pl-4">
-                  <dt className="font-mono text-[1.75rem] leading-none tracking-[-0.01em] text-star">{r.figure}</dt>
-                  <dd className="mt-2 text-[13px] leading-snug text-dim">{r.label}</dd>
-                </div>
-              ))}
+              {p.results.map((r) =>
+                r.figure ? (
+                  <div key={r.label} className="border-l border-hair pl-4">
+                    <dt className="font-mono text-[1.75rem] leading-none tracking-[-0.01em] text-star">{r.figure}</dt>
+                    <dd className="mt-2 text-[13px] leading-snug text-dim">{r.label}</dd>
+                  </div>
+                ) : (
+                  <div key={r.label} className="border-l border-hair pl-4">
+                    <dt className="sr-only">Result</dt>
+                    <dd className="text-[13.5px] leading-snug text-star">{r.label}</dd>
+                  </div>
+                ),
+              )}
             </dl>
           ) : (
             p.resultsLine && <p className="mt-4 border-l border-hair pl-4 font-mono text-[12px] uppercase tracking-[0.08em] text-star">{p.resultsLine}</p>
@@ -162,7 +169,7 @@ function ProjectEntry({ p, next }: { p: Project; next?: Project }) {
       </div>
 
       <p className="mt-8 font-mono text-[11.5px] tracking-[0.04em] text-dim">
-        <span className="text-dim/70">STACK&nbsp;&nbsp;</span>
+        <span className="text-dim">STACK&nbsp;&nbsp;</span>
         {p.stack.join(' · ')}
       </p>
 
@@ -191,7 +198,7 @@ function Projects() {
           <li key={p.slug}>
             <a href={`#/planet/${p.slug}`} className="group flex items-center gap-3 text-dim hover:text-star">
               <PlanetMark colour={p.colour} />
-              <span className="text-dim/70 group-hover:text-signal">{p.mission.replace('MISSION ', '')}</span>
+              <span className="text-dim group-hover:text-signal">{p.mission.replace('MISSION ', '')}</span>
               <span>{p.name}</span>
             </a>
           </li>

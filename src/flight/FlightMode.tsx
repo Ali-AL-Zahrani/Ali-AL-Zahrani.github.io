@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
-import { projects } from '../content'
+import { AnimatePresence, LazyMotion, domAnimation, m } from 'framer-motion'
+import { person, projects } from '../content'
 import type { Project } from '../content'
 import Scene from './Scene'
 import type { View } from './Scene'
@@ -50,6 +50,20 @@ export default function FlightMode({ view, go, reducedMotion }: Props) {
         <SystemStrip active={focus?.slug ?? null} go={go} />
       )}
 
+      {view.kind === 'system' && (
+        <div className="pointer-events-none fixed top-16 left-0 z-20 w-full">
+          <div className="mx-auto max-w-[1240px] px-8">
+            <p className="serif text-3xl leading-none text-star">
+              {person.name} <span className="ml-2 font-mono text-[11px] uppercase tracking-[0.08em] text-dim">{person.role}</span>
+            </p>
+            <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.08em] text-dim">
+              <span className="text-signal">Sector 02 — Star system.</span> Select a planet to land on a project.
+            </p>
+          </div>
+        </div>
+      )}
+
+      <LazyMotion features={domAnimation} strict>
       <AnimatePresence mode="wait">
         {focus && (
           <LandingReport
@@ -61,6 +75,7 @@ export default function FlightMode({ view, go, reducedMotion }: Props) {
           />
         )}
       </AnimatePresence>
+      </LazyMotion>
     </>
   )
 }
@@ -148,7 +163,7 @@ function LandingReport({
     ref.current?.focus({ preventScroll: true })
   }, [])
   return (
-    <motion.aside
+    <m.aside
       ref={ref}
       tabIndex={-1}
       aria-labelledby="report-title"
@@ -156,14 +171,14 @@ function LandingReport({
       animate={{ opacity: 1, x: 0 }}
       exit={reducedMotion ? { opacity: 0 } : { opacity: 0, x: 24 }}
       transition={{ duration: 0.45, ease: [0.65, 0, 0.35, 1], delay: reducedMotion ? 0 : 0.5 }}
-      className="fixed top-12 right-0 bottom-14 z-40 w-full overflow-y-auto border-l border-hair bg-void/90 px-8 pt-8 pb-10 outline-none md:w-[460px]"
+      className="fixed top-12 right-0 bottom-14 z-40 w-full overflow-y-auto border-l border-hair bg-void/90 px-8 pt-6 pb-8 outline-none md:w-[540px]"
     >
       <p className="label flex items-center gap-3">
         <span className="text-signal">Landing report</span>
         <span>{p.mission}</span>
       </p>
-      {p.badge && <p className="mt-4 font-mono text-[11px] uppercase tracking-[0.08em] text-signal">{p.badge}</p>}
-      <h2 id="report-title" className="serif mt-2 text-[2.6rem] leading-[1.02] text-star">
+      {p.badge && <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.08em] text-signal">{p.badge}</p>}
+      <h2 id="report-title" className="serif mt-1.5 text-[2.3rem] leading-[1.02] text-star">
         {p.name}
         {p.nameAr && (
           <span lang="ar" dir="rtl" className="ar ml-3 align-middle text-2xl text-dim">
@@ -171,11 +186,11 @@ function LandingReport({
           </span>
         )}
       </h2>
-      <p className="mt-3 font-mono text-[11px] leading-relaxed tracking-[0.04em] text-dim">{p.context}</p>
-      <p className="mt-5 text-[15.5px] text-star">{p.description}</p>
+      <p className="mt-2 font-mono text-[11px] leading-relaxed tracking-[0.04em] text-dim">{p.context}</p>
+      <p className="mt-3 text-[15px] leading-snug text-star">{p.description}</p>
 
-      <h3 className="label mt-8">{p.builtHeading ?? 'What I built'}</h3>
-      <ul className="mt-3 space-y-2.5 text-[14.5px] text-star/85">
+      <h3 className="label mt-5">{p.builtHeading ?? 'What I built'}</h3>
+      <ul className="mt-2 space-y-1.5 text-[13.5px] leading-snug text-star/85">
         {p.built.map((b) => (
           <li key={b} className="relative pl-5 before:absolute before:left-0 before:top-[0.8em] before:h-px before:w-2.5 before:bg-dim">
             {b}
@@ -183,13 +198,17 @@ function LandingReport({
         ))}
       </ul>
 
-      <h3 className="label mt-8">Results</h3>
+      <h3 className="label mt-5">Results</h3>
       {p.results.length > 0 ? (
-        <dl className="mt-4 grid grid-cols-1 gap-4">
+        <dl className="mt-3 grid grid-cols-1 gap-2.5">
           {p.results.map((r) => (
-            <div key={r.label} className="grid grid-cols-[8.5rem_1fr] items-baseline gap-4 border-t border-hair pt-3">
-              <dt className="font-mono text-[1.45rem] leading-none whitespace-nowrap text-star">{r.figure}</dt>
-              <dd className="text-[13px] leading-snug text-dim">{r.label}</dd>
+            <div key={r.label} className="grid grid-cols-[7.5rem_1fr] items-baseline gap-4 border-t border-hair pt-2.5">
+              {r.figure ? (
+                <dt className="font-mono text-[1.35rem] leading-none whitespace-nowrap text-star">{r.figure}</dt>
+              ) : (
+                <dt className="font-mono text-[11px] uppercase tracking-[0.08em] text-dim">Result</dt>
+              )}
+              <dd className={'text-[13px] leading-snug ' + (r.figure ? 'text-dim' : 'text-star')}>{r.label}</dd>
             </div>
           ))}
         </dl>
@@ -198,8 +217,8 @@ function LandingReport({
       )}
       {p.resultsNote && <p className="mt-4 text-[12.5px] text-dim">{p.resultsNote}</p>}
 
-      <p className="mt-8 font-mono text-[11.5px] leading-relaxed tracking-[0.04em] text-dim">
-        <span className="text-dim/70">STACK&nbsp;&nbsp;</span>
+      <p className="mt-5 font-mono text-[11.5px] leading-relaxed tracking-[0.04em] text-dim">
+        <span className="text-dim">STACK&nbsp;&nbsp;</span>
         {p.stack.join(' · ')}
       </p>
 
@@ -213,7 +232,7 @@ function LandingReport({
         </div>
       )}
 
-      <div className="mt-10 flex items-center justify-between border-t border-hair pt-5 font-mono text-[11px] uppercase tracking-[0.08em]">
+      <div className="mt-7 flex items-center justify-between border-t border-hair pt-4 font-mono text-[11px] uppercase tracking-[0.08em]">
         <button type="button" onClick={() => go('#/system')} className="uppercase tracking-[0.08em] text-dim hover:text-signal">
           ← Back to orbit
         </button>
@@ -221,6 +240,6 @@ function LandingReport({
           Next planet →
         </button>
       </div>
-    </motion.aside>
+    </m.aside>
   )
 }

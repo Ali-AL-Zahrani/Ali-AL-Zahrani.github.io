@@ -105,8 +105,8 @@ export default function App() {
             }
             aria-hidden={view.kind !== 'launch'}
           >
-            <div aria-hidden="true" className="absolute inset-y-0 left-0 w-[62%] bg-[linear-gradient(90deg,rgba(7,8,11,0.88)_0%,rgba(7,8,11,0.55)_55%,rgba(7,8,11,0)_100%)]" />
-            <div className="relative mx-auto w-full max-w-[1240px] px-8">
+            <div aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(180deg,rgba(7,8,11,0.9)_0%,rgba(7,8,11,0.6)_55%,rgba(7,8,11,0)_75%)] min-[900px]:right-auto min-[900px]:w-[62%] min-[900px]:bg-[linear-gradient(90deg,rgba(7,8,11,0.88)_0%,rgba(7,8,11,0.55)_55%,rgba(7,8,11,0)_100%)]" />
+            <div className="relative mx-auto w-full max-w-[1240px] self-start px-5 pt-20 sm:px-8 min-[900px]:self-center min-[900px]:pt-0">
               <div className={view.kind === 'launch' ? 'pointer-events-auto inline-block' : 'inline-block'}>
                 <Hero overlay onBegin={() => go('#/system')} />
               </div>
