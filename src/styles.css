@@ -69,7 +69,7 @@ body { margin: 0; line-height: 1.6; }
   background-image: linear-gradient(var(--signal), var(--signal));
 }
 
-:focus-visible {
+:focus-visible:not([tabindex='-1']) {
   outline: 1px solid var(--signal);
   outline-offset: 3px;
 }
