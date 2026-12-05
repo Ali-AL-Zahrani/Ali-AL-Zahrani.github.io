@@ -34,9 +34,16 @@ function PlanetMark({ colour }: { colour: string }) {
   )
 }
 
-function Hero() {
+export function Hero({ onBegin, overlay = false }: { onBegin?: () => void; overlay?: boolean }) {
   return (
-    <section id="top" className="relative flex min-h-[calc(100svh-3rem)] flex-col justify-center pb-16 pt-24 sm:pt-28">
+    <section
+      id={overlay ? 'launch' : 'top'}
+      className={
+        overlay
+          ? 'relative flex max-w-[62rem] flex-col'
+          : 'relative flex min-h-[calc(100svh-3rem)] flex-col justify-center pb-16 pt-24 sm:pt-28'
+      }
+    >
       <p className="label">
         <span className="text-signal">+</span>&nbsp; Ship’s log · Origin {person.coordinates}
       </p>
@@ -55,9 +62,15 @@ function Hero() {
         <a className="hairlink" href={person.resume} target="_blank" rel="noopener">Résumé</a>
         <a className="hairlink" href={`mailto:${person.email}`}>Email</a>
       </nav>
-      <a href="#station" className="label mt-16 inline-block self-start hover:text-signal sm:mt-20">
-        Begin voyage ↓
-      </a>
+      {onBegin ? (
+        <button type="button" onClick={onBegin} className="label mt-14 inline-block self-start text-star hover:text-signal">
+          Begin voyage ↓
+        </button>
+      ) : (
+        <a href="#station" className="label mt-16 inline-block self-start hover:text-signal sm:mt-20">
+          Begin voyage ↓
+        </a>
+      )}
     </section>
   )
 }
@@ -284,11 +297,11 @@ function Transmission() {
   )
 }
 
-export default function LogPage() {
+export default function LogPage({ withHero = true }: { withHero?: boolean }) {
   return (
     <>
       <main className="mx-auto max-w-[1240px] px-5 sm:px-8">
-        <Hero />
+        {withHero && <Hero />}
         <Station />
         <Projects />
         <Community />
