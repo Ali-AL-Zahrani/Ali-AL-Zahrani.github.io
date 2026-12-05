@@ -38,7 +38,7 @@ export const looks: Record<string, Look> = {
     colours: ['#141631', '#2a2d5a', '#4a4f86'], atmosphere: '#6b72b8',
   },
   'galaxy-hunters': {
-    surface: 'gas', radius: 1.25, orbit: 20.5, phase: 3.75, speed: 0.006, tilt: 0.12,
+    surface: 'gas', radius: 1.25, orbit: 20.5, phase: 5.0, speed: 0.006, tilt: 0.12,
     colours: ['#8f6c43', '#cfae7f', '#ece0c8'], atmosphere: '#e0c79e',
   },
 }
