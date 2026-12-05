@@ -174,14 +174,14 @@ Order of planets on the orbits, inner to outer: Mirsad, TERRA-SENTINEL X, PCPS, 
 
 - **Look:** an ocean planet (deep teal and blue) with a radar ring around it: a thin ring that pulses outward like a radar sweep every few seconds.
 - **Badge on the planet label:** `1ST PLACE — RIYADH`
-- **Context:** NASA Space Apps Challenge (Riyadh, Saudi Space Community) · Team ORBION (6 members) · Team lead & NISAR data engineer · Challenge: *Dancing with the SARs*
+- **Context:** NASA Space Apps Challenge 2026 (Riyadh, Saudi Space Community) · Team ORBION (6 members) · Team lead & NISAR data engineer · Challenge: *Dancing with the SARs*
 - **Description:** A web platform that maps floods through clouds by comparing NISAR L-band radar images from before and after a flood, and shows the evidence behind every detection.
 - **What I built / led:**
   - Led a cross-disciplinary team of six (Computer Science, Electrical and Telecommunications Engineering).
   - Owned the NISAR data pipeline: scene search, download and co-registration of before/after radar scenes from ASF and NASA Earthdata.
   - The app: before/after slider, "Reveal Changes", an Evidence Card for every flagged area, and "Smart Doubt", which tests how stable each detection is across thresholds and marks areas that need review.
 - **Results:**
-  - `1st place` at the NASA Space Apps Riyadh local event
+  - `1st place` at the NASA Space Apps Challenge 2026, Riyadh local event
   - Advanced to NASA's global judging
 - **Important for the builder:** this project uses explainable threshold-based change detection, **not machine learning**. Never describe it as an AI or ML model.
 - **Stack:** Python · rasterio · GDAL · NISAR L-band SAR · GeoTIFF / GeoJSON · GitHub Actions
@@ -313,7 +313,7 @@ Footer (mono, dim): `© Ali AlZahrani · Riyadh` and a small `Log mode` link.
 - Two projects won first place, each in a different event: TERRA-SENTINEL X (NASA Space Apps Challenge, Riyadh) and PCPS (IMSIU CS department exhibition, by student vote). Show each award only on its own planet. Never add them up or write "two-time winner", "2× first place" or similar anywhere, including the hero and the meta description.
 - TERRA-SENTINEL X is not machine learning. The APTWatch RAG assistant is not multi-agent.
 - Yaqth is a past startup (co-founder), described in the past tense, and it "detects", not "predicts".
-- **No dates anywhere**: no years, months, date ranges or durations, including in event names (write "NASA Space Apps Challenge", not "NASA Space Apps Challenge 2026").
+- **No dates anywhere**: no years, months, date ranges or durations, including in event names. **One exception, asked for by Ali:** TERRA-SENTINEL X shows "NASA Space Apps Challenge 2026" in its context line and its 1st-place result. No other year anywhere.
 - No GPA. No phone number on the page. No national ID. No certificate files.
 - English is the site language. Arabic appears only for the project names مرصاد and يقظ and in the volunteer table's Arabic titles (Log mode only).
 
