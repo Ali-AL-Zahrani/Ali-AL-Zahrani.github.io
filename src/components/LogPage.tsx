@@ -65,29 +65,35 @@ function Hero() {
 function Station() {
   return (
     <Sector id="station" sector="Sector 01 — Station" title={<>The <em>Station</em></>}>
-      <p className="label mb-8">Experience &amp; education</p>
-      <ol className="space-y-10">
-        {station.map((e, i) => (
-          <li key={e.title} className="grid gap-2 sm:grid-cols-[3.5rem_1fr]">
-            <span className="font-mono text-[11px] tracking-[0.08em] text-dim">{String(i + 1).padStart(2, '0')}</span>
-            <div>
-              <h3 className="text-lg font-medium text-star">
-                {e.title} <span className="text-dim">— {e.org}</span>
-              </h3>
-              {e.kind && <p className="label mt-1">{e.kind}</p>}
-              {e.points.length > 0 && (
-                <ul className="mt-4 space-y-3 text-star/85">
-                  {e.points.map((p) => (
-                    <li key={p} className="relative pl-5 before:absolute before:left-0 before:top-[0.8em] before:h-px before:w-2.5 before:bg-dim">
-                      {p}
-                    </li>
-                  ))}
-                </ul>
-              )}
-            </div>
-          </li>
+      <div className="space-y-14">
+        {station.map((g, gi) => (
+          <div key={g.label}>
+            <h3 className="label flex items-center gap-3">
+              <span className="text-signal">{String(gi + 1).padStart(2, '0')}</span>
+              {g.label}
+            </h3>
+            <ol className="mt-6 space-y-10 border-l border-hair pl-5 sm:pl-8">
+              {g.entries.map((e) => (
+                <li key={e.title + e.org}>
+                  <h4 className="text-lg font-medium text-star">
+                    {e.title} <span className="text-dim">— {e.org}</span>
+                  </h4>
+                  {e.kind && <p className="label mt-1">{e.kind}</p>}
+                  {e.points.length > 0 && (
+                    <ul className="mt-4 space-y-3 text-star/85">
+                      {e.points.map((p) => (
+                        <li key={p} className="relative pl-5 before:absolute before:left-0 before:top-[0.8em] before:h-px before:w-2.5 before:bg-dim">
+                          {p}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </li>
+              ))}
+            </ol>
+          </div>
         ))}
-      </ol>
+      </div>
     </Sector>
   )
 }
