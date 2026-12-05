@@ -59,8 +59,19 @@ export const person = {
 
 export type StationGroup = { label: string; entries: Experience[] }
 
-// Three separate groups: work experience, training programmes, education.
+// Three separate groups, in this order: education, work experience, training programmes.
 export const station: StationGroup[] = [
+  {
+    label: 'Education',
+    entries: [
+      {
+        title: 'B.Sc. Computer Science',
+        org: 'Imam Mohammad Ibn Saud Islamic University (IMSIU)',
+        kind: 'Graduated',
+        points: [],
+      },
+    ],
+  },
   {
     label: 'Experience',
     entries: [
@@ -99,17 +110,6 @@ export const station: StationGroup[] = [
       {
         title: 'Full Stack AI Engineering Bootcamp',
         org: 'SAAI, Riyadh',
-        points: [],
-      },
-    ],
-  },
-  {
-    label: 'Education',
-    entries: [
-      {
-        title: 'B.Sc. Computer Science',
-        org: 'Imam Mohammad Ibn Saud Islamic University (IMSIU)',
-        kind: 'Graduated',
         points: [],
       },
     ],
