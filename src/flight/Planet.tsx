@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef } from 'react'
 import { useFrame } from '@react-three/fiber'
-import { Html } from '@react-three/drei'
+import { Html } from '@react-three/drei/web/Html'
 import * as THREE from 'three'
 import type { Project } from '../content'
 import { noise3 } from './glsl'
@@ -95,11 +95,12 @@ type Props = {
   hovered: boolean
   focused: boolean
   dimmed: boolean
+  showName: boolean
   onHover: (slug: string | null) => void
   onSelect: (slug: string) => void
 }
 
-export default function Planet({ project, index, hovered, focused, dimmed, onHover, onSelect }: Props) {
+export default function Planet({ project, index, hovered, focused, dimmed, showName, onHover, onSelect }: Props) {
   const look = looks[project.slug]
   const orbitGroup = useRef<THREE.Group>(null)
   const body = useRef<THREE.Mesh>(null)
@@ -194,6 +195,14 @@ export default function Planet({ project, index, hovered, focused, dimmed, onHov
           {look.surface === 'pale' && <Heartbeat radius={look.radius} />}
         </group>
       </group>
+
+      {showName && !hovered && (
+        <Html position={[0, -look.radius - 0.25, 0]} center zIndexRange={[10, 0]} style={{ pointerEvents: 'none' }}>
+          <p className="pointer-events-none translate-y-1/2 whitespace-nowrap font-mono text-[10px] uppercase tracking-[0.08em] text-dim">
+            {project.name.length > 18 ? project.name.split(' ')[0] : project.name}
+          </p>
+        </Html>
+      )}
 
       {hovered && !focused && !dimmed && (
         <Html position={[0, look.radius + 0.35, 0]} center zIndexRange={[20, 0]} style={{ pointerEvents: 'none' }}>

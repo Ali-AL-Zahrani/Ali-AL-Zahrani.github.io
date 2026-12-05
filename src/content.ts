@@ -4,7 +4,8 @@
 
 export type Link = { label: string; href: string; external?: boolean }
 
-export type Metric = { figure: string; label: string }
+/** A result. Without a figure it is shown as a plain line, not a big number. */
+export type Metric = { figure?: string; label: string }
 
 export type Project = {
   slug: string
@@ -158,7 +159,7 @@ export const projects: Project[] = [
     ],
     results: [
       { figure: '1st place', label: 'at the NASA Space Apps Riyadh local event' },
-      { figure: 'Global', label: 'advanced to NASA’s global judging' },
+      { label: 'Advanced to NASA’s global judging' },
     ],
     stack: ['Python', 'rasterio', 'GDAL', 'NISAR L-band SAR', 'GeoTIFF / GeoJSON', 'GitHub Actions'],
     links: [
@@ -206,7 +207,7 @@ export const projects: Project[] = [
     ],
     results: [
       { figure: '4', label: 'vital signs read live and fed into the model' },
-      { figure: 'Explainable', label: 'every recommendation comes with the indicators behind it, not a bare label' },
+      { label: 'Every recommendation comes with the indicators behind it (explainable, not a bare label)' },
     ],
     stack: ['Python', 'scikit-learn', 'random forest', 'I²C sensors'],
     links: [{ label: 'Code', href: 'https://github.com/Ali-AL-Zahrani/wheelchair-vitals-monitor', external: true }],

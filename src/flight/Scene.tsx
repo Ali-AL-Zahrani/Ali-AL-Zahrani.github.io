@@ -205,7 +205,9 @@ function Orbits({ focus }: { focus: string | null }) {
 
 /* ---------- camera: slow eased flights between views ---------- */
 
-const LAUNCH = { pos: new THREE.Vector3(-4, 20, 44), target: new THREE.Vector3(-12, -2, 0) }
+const LAUNCH = { pos: new THREE.Vector3(-6, 24, 54), target: new THREE.Vector3(-16, -2, 0) }
+// phones and narrow windows: the system sits low and small, under the text
+const LAUNCH_NARROW = { pos: new THREE.Vector3(0, 40, 70), target: new THREE.Vector3(0, 22, 0) }
 const SYSTEM = { pos: new THREE.Vector3(0, 29, 35), target: new THREE.Vector3(0, -3.5, 0) }
 
 function CameraRig({ view, reducedMotion }: { view: View; reducedMotion: boolean }) {
@@ -243,9 +245,9 @@ function CameraRig({ view, reducedMotion }: { view: View; reducedMotion: boolean
   // where the camera wants to be for the current view (planets move, so this is live)
   const desired = () => {
     if (view.kind === 'launch') {
-      tmp.pos.copy(LAUNCH.pos)
-      tmp.tgt.copy(LAUNCH.target)
-      if (size.width < 900) tmp.tgt.set(0, 0, 0)
+      const v = size.width < 900 ? LAUNCH_NARROW : LAUNCH
+      tmp.pos.copy(v.pos)
+      tmp.tgt.copy(v.target)
       return
     }
     if (view.kind === 'system') {
@@ -310,6 +312,7 @@ export default function Scene({ view, hovered, onHover, onSelect, reducedMotion 
           hovered={hovered === p.slug}
           focused={focus === p.slug}
           dimmed={view.kind === 'launch'}
+          showName={view.kind === 'system'}
           onHover={onHover}
           onSelect={onSelect}
         />
