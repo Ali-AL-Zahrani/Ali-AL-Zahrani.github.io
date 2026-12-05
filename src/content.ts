@@ -51,7 +51,6 @@ export const person = {
   role: 'AI ENGINEER — LLMs · RAG · EARTH-OBSERVATION AI',
   intro:
     'Computer Science graduate from IMSIU in Riyadh. I build AI systems that have to be right: retrieval assistants that cite their sources, satellite-change detection that an analyst can check, and health monitors that refuse bad sensor data.',
-  status: 'OPEN TO AI / ML ENGINEERING ROLES',
   email: 'ali.a.alzahrani2000@gmail.com',
   linkedin: 'https://www.linkedin.com/in/ali-ahmed-alzahrani',
   github: 'https://github.com/Ali-AL-Zahrani',
