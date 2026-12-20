@@ -122,6 +122,7 @@ export const projects: Project[] = [
     mission: 'MISSION 01',
     name: 'Mirsad',
     nameAr: 'مرصاد',
+    badge: '3RD PLACE — GEOSPACE HACKATHON',
     context: 'Solo project · GeoSpace Hackathon, IMSIU (AI & Defense Data Analytics track)',
     description:
       'An AI early-warning system that detects change at sites from free satellite imagery (Sentinel-2 and Sentinel-1) and writes the alert report in Arabic for an analyst.',
@@ -132,6 +133,7 @@ export const projects: Project[] = [
       'Human in the loop: the system takes no action on its own; an analyst confirms or rejects every alert in a right-to-left Arabic Streamlit app.',
     ],
     results: [
+      { figure: '3rd place', label: 'at the GeoSpace Hackathon, IMSIU (solo entry)' },
       { figure: '88.3%', label: 'object-level recall on the OSCD test set (574 of 650 real changes)' },
       { figure: '75%', label: 'precision on the top 10 alerts after severity ranking' },
       { figure: '0', label: 'wrong numbers in the generated Arabic reports (every figure computed in code and checked automatically)' },

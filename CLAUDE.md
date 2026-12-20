@@ -154,6 +154,7 @@ Order of planets on the orbits, inner to outer: Mirsad, TERRA-SENTINEL X, PCPS, 
 #### Planet 1 — Mirsad (مرصاد)
 
 - **Look:** a dry desert planet (sand and ochre tones) with a tiny satellite orbiting it that occasionally sweeps a faint scan line across the surface.
+- **Badge on the planet label:** `3RD PLACE — GEOSPACE HACKATHON`
 - **Context:** Solo project · GeoSpace Hackathon, IMSIU (AI & Defense Data Analytics track)
 - **Description:** An AI early-warning system that detects change at sites from free satellite imagery (Sentinel-2 and Sentinel-1) and writes the alert report in Arabic for an analyst.
 - **What I built:**
@@ -162,6 +163,7 @@ Order of planets on the orbits, inner to outer: Mirsad, TERRA-SENTINEL X, PCPS, 
   - Arabic reports written by ALLaM-7B (SDAIA) running locally through Ollama. The model writes only the narrative; every number is written by code and automatically checked against the detection output.
   - Human in the loop: the system takes no action on its own; an analyst confirms or rejects every alert in a right-to-left Arabic Streamlit app.
 - **Results:**
+  - `3rd place` at the GeoSpace Hackathon, IMSIU (solo entry)
   - `88.3%` object-level recall on the OSCD test set (574 of 650 real changes)
   - `75%` precision on the top 10 alerts after severity ranking
   - `0` wrong numbers in the generated Arabic reports (every figure computed in code and checked automatically)
@@ -309,7 +311,7 @@ Footer (mono, dim): `© Ali AlZahrani · Riyadh` and a small `Log mode` link.
 ## 5. Rules for content (do not break)
 
 - Never invent numbers, dates, roles, awards or links. Use only what is in this file.
-- Two projects won first place, each in a different event: TERRA-SENTINEL X (NASA Space Apps Challenge, Riyadh) and PCPS (IMSIU CS department exhibition, by student vote). Show each award only on its own planet. Never add them up or write "two-time winner", "2× first place" or similar anywhere, including the hero and the meta description.
+- Two projects won first place, each in a different event: TERRA-SENTINEL X (NASA Space Apps Challenge, Riyadh) and PCPS (IMSIU CS department exhibition, by student vote). Mirsad placed 3rd at the GeoSpace Hackathon (IMSIU). Show each award only on its own planet. Never add them up or write "two-time winner", "2× first place" or similar anywhere, including the hero and the meta description.
 - TERRA-SENTINEL X is not machine learning. The APTWatch RAG assistant is not multi-agent.
 - Yaqth is a past startup (co-founder), described in the past tense, and it "detects", not "predicts".
 - **No dates anywhere**: no years, months, date ranges or durations, including in event names. **One exception, asked for by Ali:** TERRA-SENTINEL X shows "NASA Space Apps Challenge 2026" in its context line and its 1st-place result. No other year anywhere.
