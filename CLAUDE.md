@@ -147,7 +147,7 @@ Each landing report has the same structure:
 6. Links (`Code ↗`, `Live demo ↗` where given)
 7. `← Back to orbit` and `Next planet →`
 
-Order of planets on the orbits, inner to outer: Mirsad, TERRA-SENTINEL X, PCPS, Wheelchair Monitor, Yaqth, Galaxy Hunters.
+Order of planets on the orbits, inner to outer: Mirsad, TERRA-SENTINEL X, PCPS, Assistive Robotics Research, Yaqth, Galaxy Hunters.
 
 ---
 
@@ -205,21 +205,16 @@ Order of planets on the orbits, inner to outer: Mirsad, TERRA-SENTINEL X, PCPS, 
 - **Stack:** Swift · iOS · watchOS · HealthKit · Core ML · pandas · NumPy
 - **Links:** none (no public repo). Do not add a code link.
 
-#### Planet 4 — Wheelchair Armrest Vital-Signs Monitor
+#### Planet 4 — Assistive Robotics Research Project
 
 - **Look:** a small warm-white planet with a soft glow that pulses slowly like a heartbeat (about 60 bpm).
-- **Context:** AI in Disability Hackathon · Team with King Abdulaziz City for Science and Technology (KACST) · My part: the AI rehabilitation model and the link from the vital-sign readings into it
-- **Description:** A wheelchair armrest that reads the user's vital signs, with an AI model that turns those readings into a rehabilitation programme made for that user instead of one generic plan.
-- **What I built:**
-  - The rehabilitation model: a random-forest classifier (scikit-learn) that recommends a personalised programme and shows which indicators drove each recommendation, so a clinician can check its reasoning.
-  - The link from the armrest sensors to the model: heart rate, SpO₂, skin temperature and movement are read, and only validated readings are fed in, so the model never learns from sensor noise.
-  - Model inputs built from each user's own data: resting baselines, longest immobile stretch and how quickly they respond to movement prompts.
-- **Results:**
-  - `4` vital signs read live and fed into the model
-  - Every recommendation comes with the indicators behind it (explainable, not a bare label)
-- **Builder note:** do not show an accuracy figure for this project (the model was trained on simulated data). Credit only the parts listed above to Ali.
-- **Stack:** Python · scikit-learn · random forest · I²C sensors
-- **Links:** Code → https://github.com/Ali-AL-Zahrani/wheelchair-vitals-monitor
+- **Context:** Research with King Abdulaziz City for Science and Technology (KACST) · Co-researcher
+- **Description:** An assistive-technology project supporting the independence of people with disabilities.
+- **My role:** I lead the software and AI work.
+- **Results:** no numbers; show the line `Research in progress, so details are limited` instead.
+- **Builder note:** keep this entry short. Ali asked not to publish more details about it.
+- **Stack:** Python · Machine learning
+- **Links:** none. Do not add a code link.
 
 #### Planet 5 — Yaqth (يقظ)
 

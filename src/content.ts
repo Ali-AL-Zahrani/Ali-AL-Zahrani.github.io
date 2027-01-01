@@ -196,22 +196,16 @@ export const projects: Project[] = [
   {
     slug: 'wheelchair-monitor',
     mission: 'MISSION 04',
-    name: 'Wheelchair Armrest Vital-Signs Monitor',
-    context:
-      'AI in Disability Hackathon · Team with King Abdulaziz City for Science and Technology (KACST) · My part: the AI rehabilitation model and the link from the vital-sign readings into it',
+    name: 'Assistive Robotics Research Project',
+    context: 'Research with King Abdulaziz City for Science and Technology (KACST) · Co-researcher',
     description:
-      'A wheelchair armrest that reads the user’s vital signs, with an AI model that turns those readings into a rehabilitation programme made for that user instead of one generic plan.',
-    built: [
-      'The rehabilitation model: a random-forest classifier (scikit-learn) that recommends a personalised programme and shows which indicators drove each recommendation, so a clinician can check its reasoning.',
-      'The link from the armrest sensors to the model: heart rate, SpO₂, skin temperature and movement are read, and only validated readings are fed in, so the model never learns from sensor noise.',
-      'Model inputs built from each user’s own data: resting baselines, longest immobile stretch and how quickly they respond to movement prompts.',
-    ],
-    results: [
-      { figure: '4', label: 'vital signs read live and fed into the model' },
-      { label: 'Every recommendation comes with the indicators behind it (explainable, not a bare label)' },
-    ],
-    stack: ['Python', 'scikit-learn', 'random forest', 'I²C sensors'],
-    links: [{ label: 'Code', href: 'https://github.com/Ali-AL-Zahrani/wheelchair-vitals-monitor', external: true }],
+      'An assistive-technology project supporting the independence of people with disabilities.',
+    builtHeading: 'My role',
+    built: ['I lead the software and AI work.'],
+    results: [],
+    resultsLine: 'Research in progress, so details are limited',
+    stack: ['Python', 'Machine learning'],
+    links: [],
     colour: '#E2D6C2',
   },
   {
